@@ -1,5 +1,5 @@
 # Descreva a demanda de desenvolvimento de software que seu grupo pretende refletir durante a disciplina. Inclua:
-# ********1. O problema ou oportunidade percebida********
+## ********1. O problema ou oportunidade percebida********
 O problema percebido, é que temos muitas automações na empresa, que não são
 sustentadas, com isso se a automação da algum tipo de problema, por exemplo,
 fica off-line por 30 minutos, a empresa pode ter um prejuízo milionários. A
